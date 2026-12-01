@@ -9,4 +9,4 @@
 
 aura, leadbrowser.com
 
-🔗 http://linktr.ee/mariuszmalek
+🔗 https://mariuszmalek.com
