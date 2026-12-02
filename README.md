@@ -7,6 +7,6 @@
 
 ### Hey there 👋
 
-aura, leadbrowser.com
+www.aura.talk, www.leadbrowser.com
 
 🔗 https://mariuszmalek.com
