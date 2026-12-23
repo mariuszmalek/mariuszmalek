@@ -7,6 +7,9 @@
 
 ### Hey there 👋
 
-www.aura.talk, www.leadbrowser.com
+AI should see your screen, not send it to the cloud. Building Aura: local, multi-device agent.
 
+⚡ 0,6s learned workflows | 1.2s new tasks.
+
+🔗 https://www.aura.talk
 🔗 https://mariuszmalek.com
